@@ -1,0 +1,16 @@
+# Secrets: never commit these
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+
+# Traces can hold customer questions: keep them out of Git unless you mean it
+traces/
+
+# Report files that the suite writes; CI keeps its own copy
+results/

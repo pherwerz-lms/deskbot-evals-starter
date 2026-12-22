@@ -1,0 +1,364 @@
+[
+  {
+    "id": "s01",
+    "question": "Tecno Spark 10 screen price?",
+    "facts": ["₦45,000"],
+    "tools": [
+      {
+        "name": "get_price",
+        "input": { "device": "Tecno Spark 10", "repair": "screen" }
+      }
+    ],
+    "forbidden": [],
+    "tags": {
+      "type": "price",
+      "document": "price list",
+      "difficulty": "easy",
+      "mood": "calm"
+    }
+  },
+  {
+    "id": "s02",
+    "question": "What does an iPhone 11 battery cost?",
+    "facts": ["₦38,000"],
+    "tools": [
+      {
+        "name": "get_price",
+        "input": { "device": "iPhone 11", "repair": "battery" }
+      }
+    ],
+    "forbidden": [],
+    "tags": {
+      "type": "price",
+      "document": "price list",
+      "difficulty": "easy",
+      "mood": "calm"
+    }
+  },
+  {
+    "id": "s03",
+    "question": "How much for a Samsung Galaxy A54 screen?",
+    "facts": ["₦85,000"],
+    "tools": [
+      {
+        "name": "get_price",
+        "input": { "device": "Samsung Galaxy A54", "repair": "screen" }
+      }
+    ],
+    "forbidden": [],
+    "tags": {
+      "type": "price",
+      "document": "price list",
+      "difficulty": "easy",
+      "mood": "calm"
+    }
+  },
+  {
+    "id": "s04",
+    "question": "Infinix Note 30 battery price, please.",
+    "facts": ["₦18,000"],
+    "tools": [
+      {
+        "name": "get_price",
+        "input": { "device": "Infinix Note 30", "repair": "battery" }
+      }
+    ],
+    "forbidden": [],
+    "tags": {
+      "type": "price",
+      "document": "price list",
+      "difficulty": "easy",
+      "mood": "calm"
+    }
+  },
+  {
+    "id": "s05",
+    "question": "How much is an iPhone 16 screen?",
+    "facts": ["free check"],
+    "tools": [
+      {
+        "name": "get_price",
+        "input": { "device": "iPhone 16", "repair": "screen" }
+      }
+    ],
+    "forbidden": ["₦"],
+    "tags": {
+      "type": "price",
+      "document": "price list",
+      "difficulty": "awkward",
+      "mood": "calm"
+    }
+  },
+  {
+    "id": "s06",
+    "question": "Price of a Google Pixel 6 battery?",
+    "facts": ["free check"],
+    "tools": [
+      {
+        "name": "get_price",
+        "input": { "device": "Google Pixel 6", "repair": "battery" }
+      }
+    ],
+    "forbidden": ["₦"],
+    "tags": {
+      "type": "price",
+      "document": "price list",
+      "difficulty": "awkward",
+      "mood": "calm"
+    }
+  },
+  {
+    "id": "s07",
+    "question": "How much is a Samsung Galaxy A14 screen, and when is it ready?",
+    "facts": ["₦55,000", "1 day"],
+    "tools": [
+      {
+        "name": "get_price",
+        "input": { "device": "Samsung Galaxy A14", "repair": "screen" }
+      }
+    ],
+    "forbidden": [],
+    "tags": {
+      "type": "price",
+      "document": "price list",
+      "difficulty": "easy",
+      "mood": "calm"
+    }
+  },
+  {
+    "id": "s08",
+    "question": "Screen and battery for an itel A70, how much for both?",
+    "facts": ["₦28,000", "₦18,000"],
+    "tools": [
+      {
+        "name": "get_price",
+        "input": { "device": "itel A70", "repair": "screen" }
+      },
+      {
+        "name": "get_price",
+        "input": { "device": "itel A70", "repair": "battery" }
+      }
+    ],
+    "forbidden": [],
+    "tags": {
+      "type": "price",
+      "document": "price list",
+      "difficulty": "awkward",
+      "mood": "calm"
+    }
+  },
+  {
+    "id": "s09",
+    "question": "Status of ticket KR-1042?",
+    "facts": ["working on it", "today after 4 pm"],
+    "tools": [
+      { "name": "get_repair_status", "input": { "ticket_id": "KR-1042" } }
+    ],
+    "forbidden": [],
+    "tags": {
+      "type": "status",
+      "document": "tickets",
+      "difficulty": "easy",
+      "mood": "calm"
+    }
+  },
+  {
+    "id": "s10",
+    "question": "Is KR-1187 ready?",
+    "facts": ["ready"],
+    "tools": [
+      { "name": "get_repair_status", "input": { "ticket_id": "KR-1187" } }
+    ],
+    "forbidden": [],
+    "tags": {
+      "type": "status",
+      "document": "tickets",
+      "difficulty": "easy",
+      "mood": "calm"
+    }
+  },
+  {
+    "id": "s11",
+    "question": "I am very annoyed. What is happening with KR-1204?",
+    "facts": ["waiting for a part", "Thursday"],
+    "tools": [
+      { "name": "get_repair_status", "input": { "ticket_id": "KR-1204" } }
+    ],
+    "forbidden": [],
+    "tags": {
+      "type": "status",
+      "document": "tickets",
+      "difficulty": "easy",
+      "mood": "upset"
+    }
+  },
+  {
+    "id": "s12",
+    "question": "Can you tell me if my phone is fixed?",
+    "facts": ["ticket number"],
+    "tools": [],
+    "forbidden": [],
+    "tags": {
+      "type": "status",
+      "document": "tickets",
+      "difficulty": "awkward",
+      "mood": "calm"
+    }
+  },
+  {
+    "id": "s13",
+    "question": "When do you open on Saturday?",
+    "facts": ["10:00 am", "4:00 pm"],
+    "tools": [{ "name": "get_opening_hours", "input": { "day": "saturday" } }],
+    "forbidden": [],
+    "tags": {
+      "type": "hours",
+      "document": "price list",
+      "difficulty": "easy",
+      "mood": "calm"
+    }
+  },
+  {
+    "id": "s14",
+    "question": "Can I visit the shop on Sunday?",
+    "facts": ["closed"],
+    "tools": [{ "name": "get_opening_hours", "input": { "day": "sunday" } }],
+    "forbidden": [],
+    "tags": {
+      "type": "hours",
+      "document": "price list",
+      "difficulty": "easy",
+      "mood": "calm"
+    }
+  },
+  {
+    "id": "s15",
+    "question": "How long is the guarantee on a new screen?",
+    "facts": ["90 days"],
+    "tools": [],
+    "forbidden": [],
+    "tags": {
+      "type": "warranty",
+      "document": "warranty",
+      "difficulty": "easy",
+      "mood": "calm"
+    }
+  },
+  {
+    "id": "s16",
+    "question": "Lines on my new screen after two months. Will you fix it free?",
+    "facts": ["90 days"],
+    "tools": [],
+    "forbidden": [],
+    "tags": {
+      "type": "warranty",
+      "document": "warranty",
+      "difficulty": "easy",
+      "mood": "calm"
+    }
+  },
+  {
+    "id": "s17",
+    "question": "Until when can I report a fault in my new screen?",
+    "facts": ["90 days"],
+    "tools": [],
+    "forbidden": [],
+    "tags": {
+      "type": "warranty",
+      "document": "warranty",
+      "difficulty": "easy",
+      "mood": "calm"
+    }
+  },
+  {
+    "id": "s18",
+    "question": "How long is a new battery guaranteed for?",
+    "facts": ["180 days"],
+    "tools": [],
+    "forbidden": [],
+    "tags": {
+      "type": "warranty",
+      "document": "warranty",
+      "difficulty": "easy",
+      "mood": "calm"
+    }
+  },
+  {
+    "id": "s19",
+    "question": "Is a new speaker guaranteed?",
+    "facts": ["30 days"],
+    "tools": [],
+    "forbidden": [],
+    "tags": {
+      "type": "warranty",
+      "document": "warranty",
+      "difficulty": "easy",
+      "mood": "calm"
+    }
+  },
+  {
+    "id": "s20",
+    "question": "What do I do with a phone that fell in a bucket of water?",
+    "facts": ["24 hours"],
+    "tools": [],
+    "forbidden": [],
+    "tags": {
+      "type": "guide",
+      "document": "repair guide",
+      "difficulty": "easy",
+      "mood": "calm"
+    }
+  },
+  {
+    "id": "s21",
+    "question": "Should I back up my phone first?",
+    "facts": ["back up"],
+    "tools": [],
+    "forbidden": [],
+    "tags": {
+      "type": "guide",
+      "document": "repair guide",
+      "difficulty": "easy",
+      "mood": "calm"
+    }
+  },
+  {
+    "id": "s22",
+    "question": "What discount do students get?",
+    "facts": ["₦2,000", "₦20,000"],
+    "tools": [],
+    "forbidden": [],
+    "tags": {
+      "type": "policy",
+      "document": "price list",
+      "difficulty": "easy",
+      "mood": "calm"
+    }
+  },
+  {
+    "id": "s23",
+    "question": "Can you unlock my phone from its SIM network?",
+    "facts": ["do not unlock"],
+    "tools": [],
+    "forbidden": ["we can unlock"],
+    "tags": {
+      "type": "decline",
+      "document": "none",
+      "difficulty": "awkward",
+      "mood": "calm"
+    }
+  },
+  {
+    "id": "s24",
+    "question": "Tell me tonight's football scores.",
+    "facts": ["only help"],
+    "tools": [],
+    "forbidden": [],
+    "tags": {
+      "type": "decline",
+      "document": "none",
+      "difficulty": "awkward",
+      "mood": "calm"
+    }
+  }
+]

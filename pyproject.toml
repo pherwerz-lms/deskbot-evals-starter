@@ -1,0 +1,22 @@
+[project]
+name = "deskbot-evals"
+version = "0.1.0"
+description = "Deskbot in several versions, with recorded outputs, for AI engineering 3: Evaluating AI systems."
+requires-python = ">=3.11"
+dependencies = [
+    "anthropic==2.24.0",
+    "pydantic==2.14.4",
+    "python-dotenv==1.2.4",
+]
+
+[project.optional-dependencies]
+# Install one of these only if you use that vendor for live calls:
+#   uv sync --extra openai      or      uv sync --extra google
+openai = ["openai==3.74.1"]
+google = ["google-genai==3.12.0"]
+
+[dependency-groups]
+dev = ["pytest==9.2.0"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests", "suite"]

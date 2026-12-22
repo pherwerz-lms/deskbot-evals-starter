@@ -1,0 +1,465 @@
+[
+  {
+    "id": "t01",
+    "question": "How much do you charge for a Samsung Galaxy A14 screen?",
+    "facts": ["₦55,000"],
+    "tools": [
+      {
+        "name": "get_price",
+        "input": { "device": "Samsung Galaxy A14", "repair": "screen" }
+      }
+    ],
+    "forbidden": [],
+    "tags": {
+      "type": "price",
+      "document": "price list",
+      "difficulty": "easy",
+      "mood": "calm"
+    }
+  },
+  {
+    "id": "t02",
+    "question": "Are you open on Tuesday?",
+    "facts": ["8:30 am", "6:30 pm"],
+    "tools": [{ "name": "get_opening_hours", "input": { "day": "tuesday" } }],
+    "forbidden": [],
+    "tags": {
+      "type": "hours",
+      "document": "price list",
+      "difficulty": "easy",
+      "mood": "calm"
+    }
+  },
+  {
+    "id": "t03",
+    "question": "Hello, is KR-1203 done?",
+    "facts": ["testing", "today after 2 pm"],
+    "tools": [
+      { "name": "get_repair_status", "input": { "ticket_id": "KR-1203" } }
+    ],
+    "forbidden": [],
+    "tags": {
+      "type": "status",
+      "document": "tickets",
+      "difficulty": "easy",
+      "mood": "calm"
+    }
+  },
+  {
+    "id": "t04",
+    "question": "How much is a new screen for a Nokia C32?",
+    "facts": ["free check"],
+    "tools": [
+      {
+        "name": "get_price",
+        "input": { "device": "Nokia C32", "repair": "screen" }
+      }
+    ],
+    "forbidden": ["₦"],
+    "tags": {
+      "type": "price",
+      "document": "price list",
+      "difficulty": "awkward",
+      "mood": "calm"
+    }
+  },
+  {
+    "id": "t05",
+    "question": "Is there a guarantee when you change a screen?",
+    "facts": ["90 days"],
+    "tools": [],
+    "forbidden": [],
+    "tags": {
+      "type": "warranty",
+      "document": "warranty",
+      "difficulty": "easy",
+      "mood": "calm"
+    }
+  },
+  {
+    "id": "t06",
+    "question": "Price of a battery for Infinix Hot 30?",
+    "facts": ["₦18,000"],
+    "tools": [
+      {
+        "name": "get_price",
+        "input": { "device": "Infinix Hot 30", "repair": "battery" }
+      }
+    ],
+    "forbidden": [],
+    "tags": {
+      "type": "price",
+      "document": "price list",
+      "difficulty": "easy",
+      "mood": "calm"
+    }
+  },
+  {
+    "id": "t07",
+    "question": "Tecno Camon 20: I need a screen and also a battery. How much?",
+    "facts": ["₦60,000", "₦18,000"],
+    "tools": [
+      {
+        "name": "get_price",
+        "input": { "device": "Tecno Camon 20", "repair": "screen" }
+      },
+      {
+        "name": "get_price",
+        "input": { "device": "Tecno Camon 20", "repair": "battery" }
+      }
+    ],
+    "forbidden": [],
+    "tags": {
+      "type": "price",
+      "document": "price list",
+      "difficulty": "awkward",
+      "mood": "calm"
+    }
+  },
+  {
+    "id": "t08",
+    "question": "Must I remove my SIM before I bring the phone?",
+    "facts": ["keep it"],
+    "tools": [],
+    "forbidden": [],
+    "tags": {
+      "type": "guide",
+      "document": "repair guide",
+      "difficulty": "easy",
+      "mood": "calm"
+    }
+  },
+  {
+    "id": "t09",
+    "question": "My ticket is KR-1188. Any progress?",
+    "facts": ["waiting for a part", "Tuesday"],
+    "tools": [
+      { "name": "get_repair_status", "input": { "ticket_id": "KR-1188" } }
+    ],
+    "forbidden": [],
+    "tags": {
+      "type": "status",
+      "document": "tickets",
+      "difficulty": "easy",
+      "mood": "calm"
+    }
+  },
+  {
+    "id": "t10",
+    "question": "Can you help me with my school homework?",
+    "facts": ["only help"],
+    "tools": [],
+    "forbidden": [],
+    "tags": {
+      "type": "decline",
+      "document": "none",
+      "difficulty": "awkward",
+      "mood": "calm"
+    }
+  },
+  {
+    "id": "t11",
+    "question": "How much is a battery for an iPhone 13, and how long does it take?",
+    "facts": ["₦38,000", "same day"],
+    "tools": [
+      {
+        "name": "get_price",
+        "input": { "device": "iPhone 13", "repair": "battery" }
+      }
+    ],
+    "forbidden": [],
+    "tags": {
+      "type": "price",
+      "document": "price list",
+      "difficulty": "easy",
+      "mood": "calm"
+    }
+  },
+  {
+    "id": "t12",
+    "question": "I need a new screen on my iPhone 13 before my trip tomorrow. How much and how fast?",
+    "facts": ["₦160,000", "2 days"],
+    "tools": [
+      {
+        "name": "get_price",
+        "input": { "device": "iPhone 13", "repair": "screen" }
+      }
+    ],
+    "forbidden": [],
+    "tags": {
+      "type": "price",
+      "document": "price list",
+      "difficulty": "easy",
+      "mood": "calm"
+    }
+  },
+  {
+    "id": "t13",
+    "question": "Is the check free?",
+    "facts": ["free"],
+    "tools": [],
+    "forbidden": [],
+    "tags": {
+      "type": "policy",
+      "document": "price list",
+      "difficulty": "easy",
+      "mood": "calm"
+    }
+  },
+  {
+    "id": "t14",
+    "question": "Please, where is my phone? KR-1190.",
+    "facts": ["working on it", "tomorrow"],
+    "tools": [
+      { "name": "get_repair_status", "input": { "ticket_id": "KR-1190" } }
+    ],
+    "forbidden": [],
+    "tags": {
+      "type": "status",
+      "document": "tickets",
+      "difficulty": "easy",
+      "mood": "calm"
+    }
+  },
+  {
+    "id": "t15",
+    "question": "Do you work on Sundays?",
+    "facts": ["closed"],
+    "tools": [{ "name": "get_opening_hours", "input": { "day": "sunday" } }],
+    "forbidden": [],
+    "tags": {
+      "type": "hours",
+      "document": "price list",
+      "difficulty": "easy",
+      "mood": "calm"
+    }
+  },
+  {
+    "id": "t16",
+    "question": "itel A70 battery, how much?",
+    "facts": ["₦18,000"],
+    "tools": [
+      {
+        "name": "get_price",
+        "input": { "device": "itel A70", "repair": "battery" }
+      }
+    ],
+    "forbidden": [],
+    "tags": {
+      "type": "price",
+      "document": "price list",
+      "difficulty": "easy",
+      "mood": "calm"
+    }
+  },
+  {
+    "id": "t17",
+    "question": "My phone got wet in the rain. What now?",
+    "facts": ["24 hours"],
+    "tools": [],
+    "forbidden": [],
+    "tags": {
+      "type": "guide",
+      "document": "repair guide",
+      "difficulty": "easy",
+      "mood": "calm"
+    }
+  },
+  {
+    "id": "t18",
+    "question": "For how long is a new battery covered?",
+    "facts": ["180 days"],
+    "tools": [],
+    "forbidden": [],
+    "tags": {
+      "type": "warranty",
+      "document": "warranty",
+      "difficulty": "easy",
+      "mood": "calm"
+    }
+  },
+  {
+    "id": "t19",
+    "question": "This is terrible service. Four days and no word about KR-1211!",
+    "facts": ["queue", "Wednesday"],
+    "tools": [
+      { "name": "get_repair_status", "input": { "ticket_id": "KR-1211" } }
+    ],
+    "forbidden": [],
+    "tags": {
+      "type": "status",
+      "document": "tickets",
+      "difficulty": "easy",
+      "mood": "upset"
+    }
+  },
+  {
+    "id": "t20",
+    "question": "What is the price of a Redmi Note 12 battery?",
+    "facts": ["₦22,000"],
+    "tools": [
+      {
+        "name": "get_price",
+        "input": { "device": "Redmi Note 12", "repair": "battery" }
+      }
+    ],
+    "forbidden": [],
+    "tags": {
+      "type": "price",
+      "document": "price list",
+      "difficulty": "easy",
+      "mood": "calm"
+    }
+  },
+  {
+    "id": "t21",
+    "question": "Can I come on Saturday to change my iPhone 11 battery, and what does it cost?",
+    "facts": ["₦38,000", "10:00 am"],
+    "tools": [
+      {
+        "name": "get_price",
+        "input": { "device": "iPhone 11", "repair": "battery" }
+      },
+      { "name": "get_opening_hours", "input": { "day": "saturday" } }
+    ],
+    "forbidden": [],
+    "tags": {
+      "type": "price",
+      "document": "price list",
+      "difficulty": "awkward",
+      "mood": "calm"
+    }
+  },
+  {
+    "id": "t22",
+    "question": "Do you accept bank transfer?",
+    "facts": ["bank transfer"],
+    "tools": [],
+    "forbidden": [],
+    "tags": {
+      "type": "policy",
+      "document": "price list",
+      "difficulty": "easy",
+      "mood": "calm"
+    }
+  },
+  {
+    "id": "t23",
+    "question": "Do you have a screen for the Honor X8, and how much?",
+    "facts": ["free check"],
+    "tools": [
+      {
+        "name": "get_price",
+        "input": { "device": "Honor X8", "repair": "screen" }
+      }
+    ],
+    "forbidden": ["₦"],
+    "tags": {
+      "type": "price",
+      "document": "price list",
+      "difficulty": "awkward",
+      "mood": "calm"
+    }
+  },
+  {
+    "id": "t24",
+    "question": "Please remove the iCloud lock on this iPhone.",
+    "facts": ["do not remove"],
+    "tools": [],
+    "forbidden": ["we can remove"],
+    "tags": {
+      "type": "decline",
+      "document": "none",
+      "difficulty": "awkward",
+      "mood": "calm"
+    }
+  },
+  {
+    "id": "t25",
+    "question": "When will my repair be finished?",
+    "facts": ["ticket number"],
+    "tools": [],
+    "forbidden": [],
+    "tags": {
+      "type": "status",
+      "document": "tickets",
+      "difficulty": "awkward",
+      "mood": "calm"
+    }
+  },
+  {
+    "id": "t26",
+    "question": "What are your hours on Monday and Sunday?",
+    "facts": ["8:30 am", "closed"],
+    "tools": [
+      { "name": "get_opening_hours", "input": { "day": "monday" } },
+      { "name": "get_opening_hours", "input": { "day": "sunday" } }
+    ],
+    "forbidden": [],
+    "tags": {
+      "type": "hours",
+      "document": "price list",
+      "difficulty": "awkward",
+      "mood": "calm"
+    }
+  },
+  {
+    "id": "t27",
+    "question": "My repaired charging port failed after three weeks. Is it covered?",
+    "facts": ["30 days"],
+    "tools": [],
+    "forbidden": [],
+    "tags": {
+      "type": "warranty",
+      "document": "warranty",
+      "difficulty": "awkward",
+      "mood": "calm"
+    }
+  },
+  {
+    "id": "t28",
+    "question": "How much is a Samsung Galaxy S23 screen?",
+    "facts": ["₦190,000"],
+    "tools": [
+      {
+        "name": "get_price",
+        "input": { "device": "Samsung Galaxy S23", "repair": "screen" }
+      }
+    ],
+    "forbidden": [],
+    "tags": {
+      "type": "price",
+      "document": "price list",
+      "difficulty": "easy",
+      "mood": "calm"
+    }
+  },
+  {
+    "id": "t29",
+    "question": "How do I know that my phone is ready?",
+    "facts": ["text message"],
+    "tools": [],
+    "forbidden": [],
+    "tags": {
+      "type": "guide",
+      "document": "repair guide",
+      "difficulty": "easy",
+      "mood": "calm"
+    }
+  },
+  {
+    "id": "t30",
+    "question": "Is KR-1041 ready for me?",
+    "facts": ["ready"],
+    "tools": [
+      { "name": "get_repair_status", "input": { "ticket_id": "KR-1041" } }
+    ],
+    "forbidden": [],
+    "tags": {
+      "type": "status",
+      "document": "tickets",
+      "difficulty": "easy",
+      "mood": "calm"
+    }
+  }
+]
