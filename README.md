@@ -21,3 +21,7 @@ uv run python -m suite.live --file project/cases.json --cases 5   # a live run o
 | `.github/workflows/evals.yml` | The two CI jobs |
 
 The recorded answers and verdicts were written for the course. They do not come from a real model.
+
+## Licence
+
+The code and the invented data in this repository are under the MIT licence: see `LICENSE`. You may copy, change and publish them, as long as the notice stays.
